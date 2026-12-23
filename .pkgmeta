@@ -9,5 +9,5 @@ ignore:
   - .gitignore
   - .pkgmeta
   - CHANGELOG.md
-  - LICENSE
   - README.md
+  - tests

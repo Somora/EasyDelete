@@ -1,6 +1,12 @@
 # EasyDelete Changelog
 All notable changes to this project will be documented in this file.
 
+## Version 1.27
+
+- Target Retail 12.1.7 (interface 120107); validated with mock regression tests, not in-game. Update existing Classic client interface values to their current builds.
+- Add regression tests for standard and item-specific confirmation, Shift, secure and secret values.
+- Include the existing repository license and exclude development tests from the runtime package.
+
 ## Version 1.26 (2026-11-14):
 - Hold Shift as the delete confirmation opens to skip autofill and type the Blizzard confirmation manually.
 
