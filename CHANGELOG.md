@@ -1,6 +1,12 @@
 # EasyDelete Changelog
 All notable changes to this project will be documented in this file.
 
+## Version 1.28
+
+- Add account-wide opt-in item ID and item class manual-confirmation lists with slash commands.
+- Leave confirmation manual for unknown identity/class when protections are enabled; retain Shift and secure-value safeguards.
+- Add mock tests for modern/legacy lookup, explicit GUIDs, class protections and defaults.
+
 ## Version 1.27
 
 - Target Retail 12.1.7 (interface 120107); validated with mock regression tests, not in-game. Update existing Classic client interface values to their current builds.
